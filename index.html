@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A To Z Tree Service | Birmingham B44</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff;
+      color: #111;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background-color: #000;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+    nav .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+    }
+    nav .contact-buttons a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: #fff;
+      font-size: 0.9rem;
+    }
+    header {
+      background-image: url('https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=521829463370926');
+      background-size: cover;
+      background-position: center;
+      height: 80vh;
+      position: relative;
+      color: white;
+    }
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.6);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .overlay h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin: 0;
+    }
+    .overlay p {
+      font-size: 1.2rem;
+      margin: 1rem 0;
+    }
+    .overlay a button {
+      padding: 1rem 2rem;
+      font-size: 1rem;
+      background-color: #000;
+      border: 1px solid #fff;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+    }
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #ccc;
+      padding: 1rem;
+      border-radius: 8px;
+      width: 280px;
+      text-align: center;
+      transition: box-shadow 0.3s ease;
+    }
+    .card:hover {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .testimonials blockquote {
+      background: #f5f5f5;
+      padding: 1rem;
+      border-left: 5px solid #000;
+      margin: 1rem 0;
+      font-style: italic;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .gallery img {
+      width: 300px;
+      border: 2px solid #000;
+      border-radius: 6px;
+      transition: transform 0.3s ease;
+    }
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 600px;
+      margin: auto;
+    }
+    input, textarea {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+    button[type="submit"] {
+      background-color: #000;
+      color: white;
+      border: none;
+      padding: 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    iframe {
+      border-radius: 8px;
+      width: 100%;
+      height: 300px;
+      border: none;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: #000;
+      color: #fff;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">A To Z Tree Service</div>
+    <div class="contact-buttons">
+      <a href="tel:07535251771">📞 Call</a>
+      <a href="https://wa.me/447535251771">💬 WhatsApp</a>
+    </div>
+  </nav>
+
+  <header>
+    <div class="overlay">
+      <h1>Tree Care with Precision</h1>
+      <p>Serving Birmingham B44 with Expert Tree Services & Stump Grinding</p>
+      <a href="tel:07535251771"><button>📞 Call Now</button></a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">🌳 Tree Removal</div>
+      <div class="card">✂️ Pruning & Trimming</div>
+      <div class="card">🪵 Stump Grinding</div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>Customer Testimonials</h2>
+    <blockquote>“Lovely, trustworthy, friendly, courteous and professional guys… left no mess and put my mum at ease.”</blockquote>
+    <blockquote>“Great job cutting two trees in different locations. Clean, tidy, and punctual.”</blockquote>
+    <blockquote>“Brilliant communication, hassle-free, friendly service… highly recommend!”</blockquote>
+  </section>
+
+  <section>
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=100066316308655" alt="Tree service photo 1" />
+      <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=521841276703078" alt="Tree service photo 2" />
+      <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=521829463370926" alt="Tree service photo 3" />
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Get a Free Quote</h2>
+    <p>Business Hours: <strong>Mon–Sat, 8am–6pm</strong></p>
+    <form action="mailto:atoztreeserviceltd@gmail.com" method="POST" enctype="text/plain">
+      <input type="text" name="Name" placeholder="Your Name" required />
+      <input type="email" name="Email" placeholder="Your Email" required />
